@@ -1,0 +1,2 @@
+jsonschema>=4.21,<5
+pytest>=7.4,<9

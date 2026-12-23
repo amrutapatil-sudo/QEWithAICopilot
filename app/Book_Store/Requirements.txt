@@ -1,0 +1,23 @@
+# Python Dependencies for Digital Bookstore Backend
+# Install using: pip install -r requirements.txt
+
+# FastAPI - Web framework for building APIs
+fastapi==0.141.1
+
+# Uvicorn - ASGI server for FastAPI
+uvicorn[standard]==0.38.0
+
+# Pydantic - Data validation using Python type annotations
+pydantic==2.12.5
+
+# Pytest - Testing framework
+pytest==7.4.4
+
+# Pytest-asyncio - Async support for pytest
+pytest-asyncio==0.23.3
+
+# HTTPx - HTTP client for testing
+httpx==0.26.0
+
+# Python-multipart - For form data parsing (optional but recommended)
+python-multipart==0.0.20

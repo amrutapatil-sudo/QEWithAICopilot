@@ -1,0 +1,49 @@
+{
+  "workflow_id": "standard-agentic-sdlc",
+  "workflow_version": "1.0.0",
+  "steps": [
+    "ANALYZE",
+    "PLAN",
+    "DESIGN",
+    "IMPLEMENT",
+    ["REVIEW", "TEST"],
+    "BUILD",
+    "DEPLOY",
+    "DOCS",
+    "EVALUATE"
+  ],
+  "parallel_justification": {
+    "REVIEW": "Reviews the frozen implementation independently of test execution.",
+    "TEST": "Executes acceptance automation against the same implementation revision; no dependency on review findings."
+  },
+  "budgets": {
+    "max_total_tool_calls": 60,
+    "timeout_seconds": 3600,
+    "token_budget": 80000,
+    "context_budget_tokens": 100000,
+    "max_iterations": 1,
+    "max_retries": 2,
+    "backoff_seconds": 1
+  },
+  "integrations": {
+    "codemie_claude_code": "unconfigured",
+    "jira": "configured",
+    "confluence": "configured",
+    "playwright": "optional"
+  },
+  "testing": {
+    "framework": "playwright",
+    "base_url": null
+  },
+  "deployment": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8000,
+    "health_path": "/"
+  },
+  "git": {
+    "commit_changes": false,
+    "push_after_commit": false,
+    "create_pull_request": false
+  }
+}
